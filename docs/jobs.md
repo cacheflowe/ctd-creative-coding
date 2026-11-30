@@ -28,7 +28,7 @@ Search for salary guides for your field and location:
 
 ### How to find potential employers
 
-Example job search: Electrical engineering + code + music + product design
+Example job search: `Electrical engineering + code + music + product design`
 
 - What would these roles be called?
   - Creative Developer?
@@ -86,8 +86,8 @@ Example job search: UX & design in a specific city
   - Build your network
   - Go to meetups
   - Reach out to past classmates & coworkers
-    - These are the people most likely to become your future client/boss/teammate/employee
+    - These are the people most likely to become your future client/boss/teammate/employee/collaborator
   - Reach out to people with similar interests on the internet (social media, Discords, Slacks, etc)
-  - Show & share your work with like-minded people. Help others out with their work
+  - Show & share your work with like-minded people. Help others out with their work - karma is real
 
 ![Great People](../images/jobs-great-people.jpg)
