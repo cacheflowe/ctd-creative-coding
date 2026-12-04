@@ -29,9 +29,11 @@ You've inspired me!
 * Augment your other practices with code
 * Practice by giving yourself challenges like #codevember and #36daysoftype. 
 * Emulate others until you can do the work that *you* dream up
-* Follow inspirational coders and organizations on GitHub, Twitter, Instagram, and their blogs. Aspire to join them!
+* Follow inspirational coders and organizations on GitHub, Instagram, and their blogs. Aspire to join them!
+* Learn in public
 * Script yourself out of doing mundane life activities
 * Fix your family & friends' computers
+* Start a business or a community organization
 
 ## 📋 Presentations
 

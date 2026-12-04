@@ -100,6 +100,7 @@ This course explores creative uses of software development while introducing fou
 
 ### [Class 12](./classes/class-12.md) - Nov 16
 
+* Faculty Course Questionnaire (FCQ)
 * Hardware & Integration
 * Open Source
 
@@ -107,7 +108,6 @@ This course explores creative uses of software development while introducing fou
 
 ### [Class 13](./classes/class-13.md) - Nov 30
 
-* Faculty Course Questionnaire (FCQ)
 * Where are we?
 * Jobs
 * Final project help

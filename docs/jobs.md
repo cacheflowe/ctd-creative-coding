@@ -1,8 +1,8 @@
 # Jobs
 
-And how to find them
+...and how to find them
 
-See some great advice for *tech jobs* [here](https://www.youtube.com/@techjobsin2/shorts)
+See some great advice for networking: [Why your cold emails aren't paying off](https://www.youtube.com/watch?v=l7-eiKWhRHo)
 
 ## Considerations when looking for a job
 
@@ -19,7 +19,7 @@ See some great advice for *tech jobs* [here](https://www.youtube.com/@techjobsin
 
 Search for salary guides for your field and location:
 
-- https://www.creativecircle.com/salary-guide/search-salary/candidate/graphic-designer-sr/new-york-ny/
+- Google: `salary range for a <job title> in <location>`
 
 ### Organization culture
 
@@ -91,3 +91,7 @@ Example job search: UX & design in a specific city
   - Show & share your work with like-minded people. Help others out with their work - karma is real
 
 ![Great People](../images/jobs-great-people.jpg)
+
+### Resources
+
+- https://themedentertainmentjobs.com/
