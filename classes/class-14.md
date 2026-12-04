@@ -38,7 +38,7 @@ You've inspired me!
 ## 📋 Presentations
 
 * Present your final project
-* Final versions should be uploaded to Canvas by Mon, Dec 8th
+* Final versions should be uploaded to Canvas by Fri, Dec 11th
 
 ## 📝 Final Project Guidelines
 
